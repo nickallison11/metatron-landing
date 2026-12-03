@@ -689,10 +689,10 @@ export default function TermsPage() {
             conditions, you may refer a query, complaint and/or comment to
             metatron at{" "}
             <a
-              href="mailto:contact@metatron.id"
+              href="mailto:hello@metatron.id"
               className="text-[var(--accent)] underline-offset-2 hover:underline"
             >
-              contact@metatron.id
+              hello@metatron.id
             </a>
             .
           </p>

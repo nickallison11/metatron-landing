@@ -61,8 +61,8 @@ export default function ImpressumPage() {
           </Row>
           <Row label="Kontakt">
             E-Mail:{" "}
-            <a href="mailto:contact@metatron.id" className="text-[var(--text)] hover:underline">
-              contact@metatron.id
+            <a href="mailto:hello@metatron.id" className="text-[var(--text)] hover:underline">
+              hello@metatron.id
             </a>
           </Row>
           <Row label="Unternehmensgegenstand">
@@ -81,7 +81,7 @@ export default function ImpressumPage() {
           <p className="mt-4 leading-relaxed text-[var(--text-muted)]">
             metatron.id is operated by Andrew Nicholas Allison, a sole trader in Austria
             trading as metatron Labs, Obermayrstraße 5/4, 4240 Freistadt, Austria.
-            Contact: contact@metatron.id. Business: developing and operating the metatron software
+            Contact: hello@metatron.id. Business: developing and operating the metatron software
             platform and its AI assistant Kevin, and selling software subscriptions.
           </p>
         </section>

@@ -994,8 +994,8 @@ export default function Home() {
             Impressum
           </a>
           <span className="text-[var(--border)]">·</span>
-          <a href="mailto:contact@metatron.id" className="hover:text-[var(--text)]">
-            contact@metatron.id
+          <a href="mailto:hello@metatron.id" className="hover:text-[var(--text)]">
+            hello@metatron.id
           </a>
         </div>
       </footer>

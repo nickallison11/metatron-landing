@@ -137,7 +137,7 @@ export default function PrivacyPage() {
           <p className="mt-4 leading-relaxed text-[var(--text-muted)]">
             The controller for your personal data is Andrew Nicholas Allison,
             trading as metatron Labs, Obermayrstraße 5/4, 4240 Freistadt,
-            Austria (contact@metatron.id). See the{" "}
+            Austria (hello@metatron.id). See the{" "}
             <Link href="/impressum" className="text-[var(--accent)] underline-offset-2 hover:underline">
               Impressum
             </Link>
@@ -190,7 +190,7 @@ export default function PrivacyPage() {
           <p className="mt-4 leading-relaxed text-[var(--text-muted)]">
             You can ask for access to, correction or deletion of your data, restriction of or
             objection to its processing, and a copy in a portable format. Write to
-            contact@metatron.id. You can also complain to the Austrian data protection
+            hello@metatron.id. You can also complain to the Austrian data protection
             authority (Datenschutzbehörde, dsb.gv.at).
           </p>
         </section>
@@ -202,10 +202,10 @@ export default function PrivacyPage() {
           <p className="mt-4 leading-relaxed text-[var(--text-muted)]">
             For questions about this policy or your data, contact us at{" "}
             <a
-              href="mailto:contact@metatron.id"
+              href="mailto:hello@metatron.id"
               className="text-[var(--accent)] underline-offset-2 hover:underline"
             >
-              contact@metatron.id
+              hello@metatron.id
             </a>
             .
           </p>
