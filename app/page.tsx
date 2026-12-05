@@ -689,7 +689,7 @@ export default function Home() {
                   <li>· Kevin on WhatsApp, Telegram or your own AI</li>
                   <li>· 20 Kevin messages/day</li>
                   <li>· Browse founder profiles + decks</li>
-                  <li>· Pipeline + investment memos</li>
+                  <li>· Pipeline + 3 investment memos/month</li>
                   <li>· 1 founder match/week</li>
                 </ul>
               )}
@@ -738,6 +738,8 @@ export default function Home() {
                   <li>· Everything in Free</li>
                   <li>· 200 Kevin messages/day</li>
                   <li>· 10 investor matches/week</li>
+                  <li>· Strong-match alerts</li>
+                  <li>· 20 search results with details</li>
                   <li>· Kevin fills in your profile from your deck</li>
                   <li>· Full Angel Score breakdown</li>
                 </ul>
@@ -746,6 +748,9 @@ export default function Home() {
                   <li>· Everything in Free</li>
                   <li>· 200 Kevin messages/day</li>
                   <li>· 10 founder matches/week</li>
+                  <li>· Strong-match alerts</li>
+                  <li>· Unlimited investment memos</li>
+                  <li>· 20 search results with details</li>
                 </ul>
               )}
               <button
@@ -790,6 +795,7 @@ export default function Home() {
                   <li>· Everything in Basic</li>
                   <li>· Unlimited Kevin messages</li>
                   <li>· 25 investor matches/week</li>
+                  <li>· 50 search results</li>
                   <li>· Call recording + AI analysis</li>
                 </ul>
               ) : (
@@ -797,6 +803,7 @@ export default function Home() {
                   <li>· Everything in Basic</li>
                   <li>· Unlimited Kevin messages</li>
                   <li>· 25 founder matches/week</li>
+                  <li>· 50 search results</li>
                   <li>· Call recording + AI analysis</li>
                 </ul>
               )}
