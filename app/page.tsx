@@ -736,7 +736,7 @@ export default function Home() {
               {planRole === "founder" ? (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Free</li>
-                  <li>· 200 Kevin messages/day</li>
+                  <li>· Kevin on stronger AI models</li>
                   <li>· 10 investor matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
@@ -746,7 +746,7 @@ export default function Home() {
               ) : (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Free</li>
-                  <li>· 200 Kevin messages/day</li>
+                  <li>· Kevin on stronger AI models</li>
                   <li>· 10 founder matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· Unlimited investment memos</li>
@@ -793,7 +793,7 @@ export default function Home() {
               {planRole === "founder" ? (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Basic</li>
-                  <li>· Unlimited Kevin messages</li>
+                  <li>· Kevin on our most capable AI models</li>
                   <li>· 25 investor matches/week</li>
                   <li>· 50 search results</li>
                   <li>· Call recording + AI analysis</li>
@@ -801,7 +801,7 @@ export default function Home() {
               ) : (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Basic</li>
-                  <li>· Unlimited Kevin messages</li>
+                  <li>· Kevin on our most capable AI models</li>
                   <li>· 25 founder matches/week</li>
                   <li>· 50 search results</li>
                   <li>· Call recording + AI analysis</li>
