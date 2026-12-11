@@ -679,7 +679,7 @@ export default function Home() {
               {planRole === "founder" ? (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Kevin on WhatsApp, Telegram or your own AI</li>
-                  <li>· 20 Kevin messages/day</li>
+                  <li>· Kevin on fast AI models · daily limit</li>
                   <li>· Founder profile + pitch deck</li>
                   <li>· Angel Score</li>
                   <li>· 1 investor match/week</li>
@@ -687,7 +687,7 @@ export default function Home() {
               ) : (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Kevin on WhatsApp, Telegram or your own AI</li>
-                  <li>· 20 Kevin messages/day</li>
+                  <li>· Kevin on fast AI models · daily limit</li>
                   <li>· Browse founder profiles + decks</li>
                   <li>· Pipeline + 3 investment memos/month</li>
                   <li>· 1 founder match/week</li>
