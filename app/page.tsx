@@ -689,7 +689,7 @@ export default function Home() {
                   <li>· Kevin on WhatsApp, Telegram or your own AI</li>
                   <li>· Kevin on fast AI models · daily limit</li>
                   <li>· Browse founder profiles + decks</li>
-                  <li>· Pipeline + 3 investment memos/month</li>
+                  <li>· 3 investment memos/month</li>
                   <li>· 1 founder match/week</li>
                 </ul>
               )}
