@@ -739,7 +739,7 @@ export default function Home() {
                   <li>· 10 investor matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
-                  <li>· Kevin fills in your profile from your deck</li>
+                  <li>· Kevin fills in your profile from your deck, website or LinkedIn</li>
                   <li>· Full Angel Score breakdown</li>
                 </ul>
               ) : (
@@ -749,6 +749,8 @@ export default function Home() {
                   <li>· 10 founder matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
+                  <li>· Startups outside metatron, found by Kevin</li>
+                  <li>· Kevin fills in your profile from your website or LinkedIn</li>
                 </ul>
               )}
               <button
@@ -794,7 +796,6 @@ export default function Home() {
                   <li>· Kevin on our most capable AI models</li>
                   <li>· 25 investor matches/week</li>
                   <li>· 50 search results</li>
-                  <li>· Call recording + AI analysis</li>
                 </ul>
               ) : (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
@@ -802,7 +803,6 @@ export default function Home() {
                   <li>· Kevin on our most capable AI models</li>
                   <li>· 25 founder matches/week</li>
                   <li>· 50 search results</li>
-                  <li>· Call recording + AI analysis</li>
                 </ul>
               )}
               <button
