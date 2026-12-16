@@ -793,14 +793,14 @@ export default function Home() {
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Basic</li>
                   <li>· Kevin on our most capable AI models</li>
-                  <li>· 6 investor matches/week</li>
+                  <li>· 10 investor matches/week</li>
                   <li>· 50 search results</li>
                 </ul>
               ) : (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Basic</li>
                   <li>· Kevin on our most capable AI models</li>
-                  <li>· 6 founder matches/week</li>
+                  <li>· 10 founder matches/week</li>
                   <li>· 50 search results</li>
                 </ul>
               )}
