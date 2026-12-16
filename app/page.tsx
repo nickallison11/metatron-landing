@@ -736,6 +736,7 @@ export default function Home() {
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Free</li>
                   <li>· Kevin on stronger AI models</li>
+                  <li>· Voice replies from Kevin</li>
                   <li>· 3 investor matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
@@ -746,6 +747,7 @@ export default function Home() {
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Free</li>
                   <li>· Kevin on stronger AI models</li>
+                  <li>· Voice replies from Kevin</li>
                   <li>· 3 founder matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
