@@ -712,7 +712,7 @@ export default function Home() {
               </h3>
               {billing === "monthly" ? (
                 <p className="mt-4 text-3xl font-bold text-[var(--text)]">
-                  $9.99
+                  $19.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
                     /mo
@@ -720,7 +720,7 @@ export default function Home() {
                 </p>
               ) : (
                 <p className="mt-4 text-3xl font-bold text-[var(--text)]">
-                  $99.99
+                  $199.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
                     /yr
@@ -729,14 +729,14 @@ export default function Home() {
               )}
               <p className="mt-1 text-xs text-[var(--text-muted)]">
                 {billing === "monthly"
-                  ? "or $99.99/yr (save ~2 months)"
+                  ? "or $199.99/yr (save ~2 months)"
                   : "save ~2 months vs monthly"}
               </p>
               {planRole === "founder" ? (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Free</li>
                   <li>· Kevin on stronger AI models</li>
-                  <li>· 10 investor matches/week</li>
+                  <li>· 3 investor matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
                   <li>· Kevin fills in your profile from your deck, website or LinkedIn</li>
@@ -746,10 +746,9 @@ export default function Home() {
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Free</li>
                   <li>· Kevin on stronger AI models</li>
-                  <li>· 10 founder matches/week</li>
+                  <li>· 3 founder matches/week</li>
                   <li>· Strong-match alerts</li>
                   <li>· 20 search results with details</li>
-                  <li>· Startups outside metatron, found by Kevin</li>
                   <li>· Kevin fills in your profile from your website or LinkedIn</li>
                 </ul>
               )}
@@ -772,7 +771,7 @@ export default function Home() {
               </h3>
               {billing === "monthly" ? (
                 <p className="mt-4 text-3xl font-bold text-[var(--text)]">
-                  $19.99
+                  $39.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
                     /mo
@@ -780,7 +779,7 @@ export default function Home() {
                 </p>
               ) : (
                 <p className="mt-4 text-3xl font-bold text-[var(--text)]">
-                  $199.99
+                  $399.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
                     /yr
@@ -788,20 +787,20 @@ export default function Home() {
                 </p>
               )}
               <p className="mt-1 text-xs text-[var(--text-muted)]">
-                {billing === "monthly" ? "or $199.99/yr" : "per year"}
+                {billing === "monthly" ? "or $399.99/yr" : "per year"}
               </p>
               {planRole === "founder" ? (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Basic</li>
                   <li>· Kevin on our most capable AI models</li>
-                  <li>· 25 investor matches/week</li>
+                  <li>· 6 investor matches/week</li>
                   <li>· 50 search results</li>
                 </ul>
               ) : (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Everything in Basic</li>
                   <li>· Kevin on our most capable AI models</li>
-                  <li>· 25 founder matches/week</li>
+                  <li>· 6 founder matches/week</li>
                   <li>· 50 search results</li>
                 </ul>
               )}
