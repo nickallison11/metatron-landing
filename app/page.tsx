@@ -708,7 +708,7 @@ export default function Home() {
                 Coming soon
               </span>
               <h3 className="text-lg font-semibold text-[var(--text)]">
-                {roleLabel} Basic
+                Basic
               </h3>
               {billing === "monthly" ? (
                 <p className="mt-4 font-serif text-5xl text-[var(--text)]">
@@ -769,7 +769,7 @@ export default function Home() {
                 Coming soon
               </span>
               <h3 className="text-lg font-semibold text-[var(--text)]">
-                {roleLabel} Pro
+                Pro
               </h3>
               {billing === "monthly" ? (
                 <p className="mt-4 font-serif text-5xl text-[var(--text)]">
@@ -824,10 +824,10 @@ export default function Home() {
           {/* Waitlist */}
           <div className="mx-auto mt-16 max-w-lg rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-8 text-center">
             <h3 className="text-xl font-semibold text-[var(--text)]">
-              Be first to access {roleLabel} Basic & Pro
+              Be first to access Basic & Pro
             </h3>
             <p className="mt-2 text-sm text-[var(--text-muted)]">
-              {roleLabel} Basic and Pro are coming soon. Join the waitlist and
+              Basic and Pro are coming soon. Join the waitlist and
               we&apos;ll notify you when they launch.
             </p>
             {waitlistStatus === "success" ? (
