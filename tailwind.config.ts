@@ -5,8 +5,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["var(--font-dm-sans)", "Arial", "sans-serif"],
-        mono: ["var(--font-jetbrains-mono)", "monospace"],
+        sans: ["var(--font-sans)", "Geist", "Arial", "sans-serif"],
+        serif: ["var(--font-serif)", "Instrument Serif", "Georgia", "serif"],
+        mono: ["var(--font-mono)", "Geist Mono", "monospace"],
       },
       colors: {
         "metatron-accent": "#6c5ce7",

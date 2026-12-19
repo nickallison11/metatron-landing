@@ -182,7 +182,7 @@ export default function Home() {
               href={PLATFORM}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-lg bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)]"
+              className="rounded-full bg-[var(--accent)] px-4 py-2 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)]"
             >
               Launch app
             </a>
@@ -193,7 +193,7 @@ export default function Home() {
               type="button"
               onClick={() => setMenuOpen((o) => !o)}
               aria-label="Toggle menu"
-              className="rounded-lg border border-[var(--border)] p-2 text-[var(--text-muted)]"
+              className="rounded-full border border-[var(--border)] p-2 text-[var(--text-muted)]"
             >
               {menuOpen ? (
                 <svg
@@ -262,7 +262,7 @@ export default function Home() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMenuOpen(false)}
-              className="inline-flex w-fit rounded-lg bg-[var(--accent)] px-4 py-2 font-medium text-white transition hover:bg-[var(--accent-hover)]"
+              className="inline-flex w-fit rounded-full bg-[var(--accent)] px-4 py-2 font-medium text-white transition hover:bg-[var(--accent-hover)]"
             >
               Launch app
             </a>
@@ -288,7 +288,7 @@ export default function Home() {
             Credibility, both ways.
           </div>
           <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight text-[var(--text)] sm:text-5xl md:text-6xl">
-            Great founders exist everywhere. Now capital can find them.
+            Great founders exist <em>everywhere</em>. Now capital can find them.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--text-muted)] sm:text-xl">
             Founders show who they are and what they&apos;ve built. Investors
@@ -297,7 +297,7 @@ export default function Home() {
           <div className="mt-10 flex justify-center">
             <a
               href="#roles"
-              className="inline-flex min-w-[200px] justify-center rounded-lg bg-[var(--accent)] px-8 py-3 font-medium text-white transition hover:bg-[var(--accent-hover)]"
+              className="inline-flex min-w-[200px] justify-center rounded-full bg-[var(--accent)] px-8 py-3 font-medium text-white transition hover:bg-[var(--accent-hover)]"
             >
               Get started here
             </a>
@@ -344,7 +344,7 @@ export default function Home() {
               >
                 <p
                   className="text-xs uppercase tracking-widest text-[var(--accent-teal)]"
-                  style={{ fontFamily: "var(--font-jetbrains-mono), monospace" }}
+                  style={{ fontFamily: "var(--font-mono), monospace" }}
                 >
                   {card.role}
                 </p>
@@ -368,8 +368,8 @@ export default function Home() {
                     rel="noopener noreferrer"
                     className={
                       card.primary
-                        ? "inline-flex justify-center rounded-lg bg-[var(--accent)] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)]"
-                        : "inline-flex justify-center rounded-lg border border-[var(--border)] px-4 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]"
+                        ? "inline-flex justify-center rounded-full bg-[var(--accent)] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)]"
+                        : "inline-flex justify-center rounded-full border border-[var(--border)] px-4 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]"
                     }
                   >
                     {card.cta}
@@ -476,7 +476,7 @@ export default function Home() {
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div
               className="rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-5 font-mono text-sm leading-relaxed shadow-lg"
-              style={{ fontFamily: "var(--font-jetbrains-mono), monospace" }}
+              style={{ fontFamily: "var(--font-mono), monospace" }}
             >
               <div className="mb-4 flex gap-2">
                 <span className="h-3 w-3 rounded-full bg-[#ff5f57]" />
@@ -523,7 +523,7 @@ export default function Home() {
                   href={PLATFORM}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--bg-card)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]/40"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-card)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]/40"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element -- small inline brand mark in link */}
                   <img
@@ -537,7 +537,7 @@ export default function Home() {
                   href={WHATSAPP_KEVIN}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--bg-card)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]/40"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-card)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]/40"
                 >
                   <EcosystemBrandLogo kind="whatsapp" size="sm" />
                   WhatsApp
@@ -546,7 +546,7 @@ export default function Home() {
                   href={TELEGRAM_KEVIN}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--bg-card)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]/40"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg-card)] px-5 py-2.5 text-sm font-medium text-[var(--text)] transition hover:border-[var(--accent)]/40"
                 >
                   <EcosystemBrandLogo kind="telegram" size="sm" />
                   Telegram
@@ -628,13 +628,13 @@ export default function Home() {
               Start free. Upgrade when you&apos;re ready.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <div className="inline-flex rounded-lg border border-[var(--border)] bg-[var(--bg-card)] p-1">
+            <div className="inline-flex rounded-full border border-[var(--border)] bg-[var(--bg-card)] p-1">
               {(["founder", "investor"] as const).map((r) => (
                 <button
                   key={r}
                   type="button"
                   onClick={() => setPlanRole(r)}
-                  className={`rounded-md px-5 py-2 text-sm font-medium transition ${
+                  className={`rounded-full px-5 py-2 text-sm font-medium transition ${
                     planRole === r
                       ? "bg-[var(--accent)] text-white"
                       : "text-[var(--text-muted)] hover:text-[var(--text)]"
@@ -644,11 +644,11 @@ export default function Home() {
                 </button>
               ))}
             </div>
-            <div className="inline-flex rounded-lg border border-[var(--border)] bg-[var(--bg-card)] p-1">
+            <div className="inline-flex rounded-full border border-[var(--border)] bg-[var(--bg-card)] p-1">
               <button
                 type="button"
                 onClick={() => setBilling("monthly")}
-                className={`rounded-md px-5 py-2 text-sm font-medium transition ${
+                className={`rounded-full px-5 py-2 text-sm font-medium transition ${
                   billing === "monthly"
                     ? "bg-[var(--accent)] text-white"
                     : "text-[var(--text-muted)] hover:text-[var(--text)]"
@@ -659,7 +659,7 @@ export default function Home() {
               <button
                 type="button"
                 onClick={() => setBilling("annual")}
-                className={`rounded-md px-5 py-2 text-sm font-medium transition ${
+                className={`rounded-full px-5 py-2 text-sm font-medium transition ${
                   billing === "annual"
                     ? "bg-[var(--accent)] text-white"
                     : "text-[var(--text-muted)] hover:text-[var(--text)]"
@@ -675,7 +675,7 @@ export default function Home() {
             {/* Free */}
             <div className="flex flex-col rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-6">
               <h3 className="text-lg font-semibold text-[var(--text)]">Free</h3>
-              <p className="mt-4 text-3xl font-bold text-[var(--text)]">$0</p>
+              <p className="mt-4 font-serif text-5xl text-[var(--text)]">$0</p>
               {planRole === "founder" ? (
                 <ul className="mt-6 flex-1 space-y-2 text-sm text-[var(--text-muted)]">
                   <li>· Kevin on WhatsApp, Telegram or your own AI</li>
@@ -696,7 +696,7 @@ export default function Home() {
                 href={`${PLATFORM}/auth/signup?role=${planRole}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-flex justify-center rounded-lg bg-[var(--accent)] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)]"
+                className="mt-8 inline-flex justify-center rounded-full bg-[var(--accent)] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)]"
               >
                 Get started free
               </a>
@@ -711,7 +711,7 @@ export default function Home() {
                 {roleLabel} Basic
               </h3>
               {billing === "monthly" ? (
-                <p className="mt-4 text-3xl font-bold text-[var(--text)]">
+                <p className="mt-4 font-serif text-5xl text-[var(--text)]">
                   $19.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
@@ -719,7 +719,7 @@ export default function Home() {
                   </span>
                 </p>
               ) : (
-                <p className="mt-4 text-3xl font-bold text-[var(--text)]">
+                <p className="mt-4 font-serif text-5xl text-[var(--text)]">
                   $199.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
@@ -757,7 +757,7 @@ export default function Home() {
               <button
                 type="button"
                 disabled
-                className="mt-8 inline-flex w-full cursor-not-allowed items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2.5 text-sm font-medium text-[var(--text-muted)]"
+                className="mt-8 inline-flex w-full cursor-not-allowed items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2.5 text-sm font-medium text-[var(--text-muted)]"
               >
                 Coming soon
               </button>
@@ -772,7 +772,7 @@ export default function Home() {
                 {roleLabel} Pro
               </h3>
               {billing === "monthly" ? (
-                <p className="mt-4 text-3xl font-bold text-[var(--text)]">
+                <p className="mt-4 font-serif text-5xl text-[var(--text)]">
                   $39.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
@@ -780,7 +780,7 @@ export default function Home() {
                   </span>
                 </p>
               ) : (
-                <p className="mt-4 text-3xl font-bold text-[var(--text)]">
+                <p className="mt-4 font-serif text-5xl text-[var(--text)]">
                   $399.99
                   <span className="text-base font-normal text-[var(--text-muted)]">
                     {" "}
@@ -809,7 +809,7 @@ export default function Home() {
               <button
                 type="button"
                 disabled
-                className="mt-8 inline-flex w-full cursor-not-allowed items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2.5 text-sm font-medium text-[var(--text-muted)]"
+                className="mt-8 inline-flex w-full cursor-not-allowed items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-card)] px-4 py-2.5 text-sm font-medium text-[var(--text-muted)]"
               >
                 Coming soon
               </button>
@@ -865,7 +865,7 @@ export default function Home() {
                 <button
                   type="submit"
                   disabled={waitlistStatus === "loading"}
-                  className="w-full rounded-lg bg-[var(--accent)] px-4 py-3 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)] disabled:opacity-60"
+                  className="w-full rounded-full bg-[var(--accent)] px-4 py-3 text-sm font-medium text-white transition hover:bg-[var(--accent-hover)] disabled:opacity-60"
                 >
                   {waitlistStatus === "loading"
                     ? "Joining…"
