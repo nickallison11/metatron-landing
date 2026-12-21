@@ -1,5 +1,6 @@
 "use client";
 
+import { ChatGPTLogo, ClaudeLogo, GeminiLogo, GrokLogo } from "@/components/AppLogos";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -509,8 +510,8 @@ export default function Home() {
                 Meet Kevin
               </h2>
               <p className="mt-4 text-[var(--text-muted)] leading-relaxed">
-                Kevin is metatron&apos;s AI agent. He lives on the web, Telegram
-                and WhatsApp, learns about you, and makes introductions between
+                Kevin is metatron&apos;s AI agent. He lives on the web, WhatsApp
+                and Telegram, and inside Claude, ChatGPT, Gemini and Grok. He learns about you, and makes introductions between
                 founders, connectors and investors that actually make sense.
               </p>
               <p className="mt-4 text-[var(--text-muted)] leading-relaxed">
@@ -974,6 +975,64 @@ export default function Home() {
                   <div className="mt-0.5 break-words text-sm text-[var(--text-muted)]">
                     t.me/Kevinmetatron_bot
                   </div>
+                </div>
+              </a>
+            </div>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <a
+                href={PLATFORM}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-5 text-[var(--text)] transition hover:border-[var(--accent)]/40"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--border)]">
+                  <ClaudeLogo className="h-6 w-6" />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="font-medium text-[var(--text)]">Claude</div>
+                  <div className="mt-0.5 break-words text-sm text-[var(--text-muted)]">Connector</div>
+                </div>
+              </a>
+              <a
+                href={PLATFORM}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-5 text-[var(--text)] transition hover:border-[var(--accent)]/40"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--border)]">
+                  <ChatGPTLogo className="h-6 w-6" />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="font-medium text-[var(--text)]">ChatGPT</div>
+                  <div className="mt-0.5 break-words text-sm text-[var(--text-muted)]">Business plans</div>
+                </div>
+              </a>
+              <a
+                href={PLATFORM}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-5 text-[var(--text)] transition hover:border-[var(--accent)]/40"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--border)]">
+                  <GeminiLogo className="h-6 w-6" />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="font-medium text-[var(--text)]">Gemini</div>
+                  <div className="mt-0.5 break-words text-sm text-[var(--text-muted)]">Web app</div>
+                </div>
+              </a>
+              <a
+                href={PLATFORM}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 rounded-[var(--radius)] border border-[var(--border)] bg-[var(--bg-card)] p-5 text-[var(--text)] transition hover:border-[var(--accent)]/40"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--border)]">
+                  <GrokLogo className="h-6 w-6" />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="font-medium text-[var(--text)]">Grok</div>
+                  <div className="mt-0.5 break-words text-sm text-[var(--text-muted)]">Connector</div>
                 </div>
               </a>
             </div>
